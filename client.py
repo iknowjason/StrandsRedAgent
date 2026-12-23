@@ -95,7 +95,8 @@ from memory.campaign_memory import initialize
 # PROVIDER = "openai"
 # MODEL_ID = "gpt-4o"
 PROVIDER = "openai"
-MODEL_ID = "gpt-6.2-sol"
+#refusal issues with gpt-6.2-sol
+MODEL_ID = "gpt-5.2"
 
 # --- Anthropic Claude ---
 # PROVIDER = "anthropic"
